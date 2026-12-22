@@ -13,6 +13,7 @@ A curated list of awesome resources for traveling in China — visas, transport,
 - [China Visa-Free Countries List](https://hellochinatrip.com/china-visa-free-countries/) — Countries with 30-day visa-free entry to China
 - [APEC Business Travel Card](https://en.wikipedia.org/wiki/APEC_Business_Travel_Card) — Multi-entry fast-track for business travelers
 - [China Travel Permits for Tibet](https://hellochinatrip.com/tibet-tours/) — TTP and permit requirements for visiting Tibet
+- [China Verified Visa Checker](https://chinaverified.org/tools/visa-checker/) — Free checker for 30-day visa-free entry, mutual exemptions and 240-hour transit by passport, with links to official sources
 
 ## Transport & High-Speed Rail
 
