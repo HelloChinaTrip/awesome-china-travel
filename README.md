@@ -56,6 +56,7 @@ A curated list of awesome resources for traveling in China — visas, transport,
 
 - [China Medical Tourism Guide](https://hellochinatrip.com/med/) — 78 top hospitals for international patients
 - [China Hospitals Directory (Open Data)](https://github.com/HelloChinaTrip/china-travel-open-data) — 78 Grade 3 Class A hospitals with specialties
+- [ChinaCareCatalog](https://chinacarecatalog.com/) — English-language hospital and international department directory with appointment guidance and source links
 - [Travel Insurance for China](https://hellochinatrip.com/travel-insurance-china/) — What to look for
 - [Health & Safety in China](https://hellochinatrip.com/safety-in-china/) — Practical safety tips
 - [Tap Water & Food Safety](https://hellochinatrip.com/food-safety-china/) — What tourists should know
