@@ -41,6 +41,7 @@ A curated list of awesome resources for traveling in China — visas, transport,
 - [Zhangjiajie Travel Guide](https://hellochinatrip.com/zhangjiajie/) — Avatar mountains, glass bridge
 - [Tibet Travel Guide](https://hellochinatrip.com/tibet/) — Lhasa, Everest Base Camp, high-altitude tips
 - [Yunnan Travel Guide](https://hellochinatrip.com/yunnan/) — Kunming, Dali, Lijiang, Shangri-La
+- [Guangdong Local Travel](https://travel.guangdonglocal.com/) — English-language Guangzhou and Guangdong guides from a local team: Cantonese food, wholesale markets, metro and day trips
 - [44 City Guides (Free PDFs)](https://hellochinatrip.com/china-travel-guide-2025/) — Downloadable guides for every major city
 - [China Travel Guides (GitHub)](https://github.com/HelloChinaTrip/china-travel-guides) — 44 city PDF guides in one open repository
 
