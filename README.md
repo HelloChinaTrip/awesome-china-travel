@@ -67,6 +67,7 @@ A curated list of awesome resources for traveling in China — visas, transport,
 - [China Group Tours](https://hellochinatrip.com/grouptours/) — 50+ handcrafted small-group tours with real prices
 - [China Attraction Tickets](https://hellochinatrip.com/tickets/) — Book skip-the-line tickets with real people
 - [China Travel Open Data](https://github.com/HelloChinaTrip/china-travel-open-data) — Tours, hospitals, tickets, HSR datasets
+- [ChinaRoutePlanner](https://chinarouteplanner.com/) — Estimate trip costs in six currencies, check visa-free options and track pre-departure tasks
 
 ## For Families & Students
 
