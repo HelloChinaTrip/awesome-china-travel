@@ -43,7 +43,6 @@ A curated list of awesome resources for traveling in China — visas, transport,
 - [Yunnan Travel Guide](https://hellochinatrip.com/yunnan/) — Kunming, Dali, Lijiang, Shangri-La
 - [44 City Guides (Free PDFs)](https://hellochinatrip.com/china-travel-guide-2025/) — Downloadable guides for every major city
 - [China Travel Guides (GitHub)](https://github.com/HelloChinaTrip/china-travel-guides) — 44 city PDF guides in one open repository
-
 - [Shenzhen Trip Guide](https://shenzhentripguide.com/) – Free English guide to Shenzhen for international visitors: Hong Kong border crossings, visa rules, WeChat/Alipay setup, eSIMs, metro and neighborhoods.
 
 ## Food & Culture
